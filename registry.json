@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "repo": "sanwu8687/cubedata-plugins",
+  "updatedAt": "2026-12-17",
+  "releaseTag": "plugins-v2.2.0",
+  "plugins": [
+    {
+      "id": "ai-engine",
+      "name": "本地 / 云端 AI 推理引擎",
+      "version": "1.0.0",
+      "kind": "ai",
+      "description": "为拉片室 9 个创作环节提供本地或云端大模型推理：优先直连本机 Ollama（支持 Qwen2.5-VL 视觉看图+写稿），也支持 OpenAI 兼容接口（DeepSeek / 火山方舟）及 Codex CLI。",
+      "minAppVersion": "2.2.0",
+      "changelog": "新增三档硬件自适应分片参数与 Codex CLI 长上下文适配。",
+      "size": 1605,
+      "sha256": "d73a2a6c1ad97b8e0c2725389edb8f7f229f4ae0ccff8c4ed3da5ad04c5703b2",
+      "zipUrl": "https://github.com/sanwu8687/cubedata-plugins/releases/download/plugins-v2.2.0/ai-engine-1.0.0.zip",
+      "fallbackUrls": [
+        "https://ghfast.top/https://github.com/sanwu8687/cubedata-plugins/releases/download/plugins-v2.2.0/ai-engine-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "aria2-fast",
+      "name": "aria2 多线程高速下载引擎",
+      "version": "1.37.0",
+      "kind": "downloader",
+      "description": "一键安装并托管官方 aria2c 下载引擎，为国内网盘直链和 HTTP 视频提供最高 16 线程断点续传加速，无需手动配置命令行或环境变量。",
+      "minAppVersion": "2.2.0",
+      "changelog": "稳定版 aria2 1.37.0 RPC 加速组件。",
+      "size": 1536,
+      "sha256": "ac42f55fd9b05846b3965479b5bdb2b5ccefa1b60039f4e14b2a7dfba8295f6b",
+      "zipUrl": "https://github.com/sanwu8687/cubedata-plugins/releases/download/plugins-v2.2.0/aria2-fast-1.37.0.zip",
+      "fallbackUrls": [
+        "https://ghfast.top/https://github.com/sanwu8687/cubedata-plugins/releases/download/plugins-v2.2.0/aria2-fast-1.37.0.zip"
+      ]
+    },
+    {
+      "id": "cn-pan-search",
+      "name": "国内网盘聚合搜索扩展",
+      "version": "1.0.0",
+      "kind": "source",
+      "description": "内置国内短剧网盘搜索引擎与自定义抓取站点适配（如 kunbo888 等），在下载中心搜索中文剧名时自动汇总夸克/百度/阿里/迅雷公开分享链接，并支持管理自定义站源。",
+      "minAppVersion": "2.2.0",
+      "changelog": "初始收录主流国内公开短剧片源入口。",
+      "size": 976,
+      "sha256": "6db08356892c0287b765f5ce7450305fbebe6fe82fb8c017660520ecaf0ef216",
+      "zipUrl": "https://github.com/sanwu8687/cubedata-plugins/releases/download/plugins-v2.2.0/cn-pan-search-1.0.0.zip",
+      "fallbackUrls": [
+        "https://ghfast.top/https://github.com/sanwu8687/cubedata-plugins/releases/download/plugins-v2.2.0/cn-pan-search-1.0.0.zip"
+      ]
+    },
+    {
+      "id": "openlist-pan",
+      "name": "OpenList 网盘聚合服务",
+      "version": "4.2.10",
+      "kind": "pan",
+      "description": "一键安装并托管开源 OpenList（Alist 社区延续版）本地服务。您只需在本地授权绑定自己的夸克 / 百度 / 阿里云盘 / 迅雷 / 115 账号，即可直接在 Cube 下载中心浏览目录并用 aria2 多线程高速拉取视频。",
+      "minAppVersion": "2.2.0",
+      "changelog": "同步 OpenList v4.2.10 Windows x64 构建。",
+      "size": 1683,
+      "sha256": "191e2800e519c99431602409459900a76d4e16864a265a81fea1f9743f8860bf",
+      "zipUrl": "https://github.com/sanwu8687/cubedata-plugins/releases/download/plugins-v2.2.0/openlist-pan-4.2.10.zip",
+      "fallbackUrls": [
+        "https://ghfast.top/https://github.com/sanwu8687/cubedata-plugins/releases/download/plugins-v2.2.0/openlist-pan-4.2.10.zip"
+      ]
+    },
+    {
+      "id": "whisper-asr",
+      "name": "Whisper 本地语音转字幕",
+      "version": "1.1.0",
+      "kind": "media",
+      "description": "离线提取短剧对白与时间码：本机有 Python+CUDA 时自动调用 faster-whisper 极速识别；零 Python 环境也可点击「一键安装」下载独立 whisper.cpp 引擎免配即用。",
+      "minAppVersion": "2.2.0",
+      "changelog": "新增零 Python 依赖的 whisper.cpp b5907 一键安装与自动字幕对齐。",
+      "size": 1517,
+      "sha256": "578175a2ceca7953ab13f0058e99192bee0df4b6cc2c5daa2e7dc1dc53ccf976",
+      "zipUrl": "https://github.com/sanwu8687/cubedata-plugins/releases/download/plugins-v2.2.0/whisper-asr-1.1.0.zip",
+      "fallbackUrls": [
+        "https://ghfast.top/https://github.com/sanwu8687/cubedata-plugins/releases/download/plugins-v2.2.0/whisper-asr-1.1.0.zip"
+      ]
+    }
+  ]
+}
